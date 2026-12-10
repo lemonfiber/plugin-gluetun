@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "gluetun"
 name        = "Gluetun"
-version     = "0.18.0"
+version     = "0.19.0"
 description = "Routes torrent traffic through your VPN and blocks it if the VPN drops"
 without_it  = "Your home IP is visible to every peer"
 upstream    = "https://github.com/qdm12/gluetun"
